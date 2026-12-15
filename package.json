@@ -8,16 +8,16 @@
     "email": "contact@nebeto.xyz",
     "url": "https://www.nebeto.xyz"
   },
-  "license": "./LICENCE.md",
+  "license": "MIT",
   "main": "dist/index.js",
-  "homepage": "https://github.com/nebetoxyz/create-pull-request-action#readme",
+  "homepage": "https://github.com/nebeto-studio/create-pull-request--action#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/nebetoxyz/create-pull-request-action.git"
+    "url": "git+https://github.com/nebeto-studio/create-pull-request--action.git"
   },
   "bugs": {
     "email": "contact@nebeto.xyz",
-    "url": "https://github.com/nebetoxyz/create-pull-request-action/issues"
+    "url": "https://github.com/nebeto-studio/create-pull-request--action/issues"
   },
   "keywords": [
     "github-action",
@@ -36,9 +36,11 @@
     "@actions/github": "^9.1.1"
   },
   "devDependencies": {
+    "@eslint/js": "^10.0.1",
     "@rollup/plugin-commonjs": "^29.0.2",
     "@rollup/plugin-node-resolve": "^16.0.0",
     "eslint": "^10.3.0",
+    "globals": "^17.15.0",
     "jest": "^30.4.2",
     "rollup": "^4.34.8"
   }
