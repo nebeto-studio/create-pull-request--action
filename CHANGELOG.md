@@ -1,5 +1,25 @@
 # Changelog
 
+## [1.14.1](https://github.com/nebeto-studio/create-pull-request--action/compare/v1.14.0...v1.14.1) (2026-12-15)
+
+
+### Bug Fixes & Dependencies
+
+* **ci:** align action CI & release-please with org ruleset and update npm deps ([#28](https://github.com/nebeto-studio/create-pull-request--action/issues/28)) ([0716576](https://github.com/nebeto-studio/create-pull-request--action/commit/0716576a026cf2e19d0e7e8ebda71bd5c29dde02))
+
+
+### Refactoring
+
+* rename LICENCE.md ([#20](https://github.com/nebeto-studio/create-pull-request--action/issues/20)) ([acf0482](https://github.com/nebeto-studio/create-pull-request--action/commit/acf048205b6e1a832c5f007e97f9eae4be15ac0a))
+
+
+### CI/CD
+
+* add concurrency on develop ([927390e](https://github.com/nebeto-studio/create-pull-request--action/commit/927390edda86c348c8130f9f75618c04e188353a))
+* fix missing permissions on release workflow ([19601d0](https://github.com/nebeto-studio/create-pull-request--action/commit/19601d0f2b60a52a437720ffd3e653454b1c8a70))
+* pin GitHub Actions to 40-char commit SHAs ([#25](https://github.com/nebeto-studio/create-pull-request--action/issues/25)) ([6c85abb](https://github.com/nebeto-studio/create-pull-request--action/commit/6c85abbf1e2d3c1cc3354f1a709efebbb3dae945))
+* pin precisely actions ([0a46bde](https://github.com/nebeto-studio/create-pull-request--action/commit/0a46bde993343f2d7afa8a4ee92c0f9b217d35ec))
+
 ## [1.14.0](https://github.com/nebetoxyz/create-pull-request--action/compare/v1.13.0...v1.14.0) (2025-03-26)
 
 
